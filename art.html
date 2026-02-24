@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Art Collage</title>
+ <link rel="stylesheet" href="styleart.css">
+<style>
+
+
+
+body{
+    margin:0;
+    background:white;
+    height:100vh;
+    overflow:hidden;
+    font-family:Arial, sans-serif;
+}
+
+
+
+.collage-area{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    width:600px;
+    height:450px;
+}
+
+
+
+.draggable{
+    position:absolute;
+    cursor:grab;
+    user-select:none;
+}
+
+.draggable:active{
+    cursor:grabbing;
+}
+
+
+.art{
+    width:290px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+
+
+.shape{
+    width:150px;
+    height:150px;
+}
+
+.star{
+    background:gold;
+    clip-path:polygon(
+        50% 0%, 61% 35%, 98% 35%, 
+        68% 57%, 79% 91%, 
+        50% 70%, 21% 91%, 
+        32% 57%, 2% 35%, 39% 35%
+    );
+}
+
+.pink{
+    background:pink;
+        clip-path:polygon(
+        50% 0%, 61% 35%, 98% 35%, 
+        68% 57%, 79% 91%, 
+        50% 70%, 21% 91%, 
+        32% 57%, 2% 35%, 39% 35%   );
+}
+.pink::before,
+.pink::after{
+    content:"";
+    position:absolute;
+    width:80px;
+    height:80px;
+    background:pink;
+    border-radius:50%;
+}
+.pink::before{
+    top:-40px;
+    left:0;
+}
+.pink::after{
+    left:40px;
+    top:0;
+}
+
+.blob{
+    background: skyblue;
+         clip-path:polygon(
+        50% 0%, 61% 35%, 98% 35%, 
+        68% 57%, 79% 91%, 
+        50% 70%, 21% 91%, 
+        32% 57%, 2% 35%, 39% 35%   );
+}
+
+</style>
+</head>
+
+<body>
+
+
+<div class="collage-area">
+
+    <!-- ARTWORK (replace image paths with yours) -->
+    <img src="assets/tyler.jpg" class="draggable art" style="top:20px; left:40px;">
+    <img src="assets/light.jpg" class="draggable art" style="top:180px; left:200px;">
+    <img src="assets/blue.jpg" class="draggable art" style="top:60px; left:350px;">
+  <img src="assets/straw.jpg" class="draggable art" style="top:10px; left:250px;">
+
+</div>
+
+
+
+<div class="draggable shape star" style="top:80px; left:80px;"></div>
+<div class="draggable shape pink" style="top:400px; left:120px;"></div>
+<div class="draggable shape blob" style="top:150px; right:120px;"></div>
+
+<script>
+
+
+
+document.querySelectorAll(".draggable").forEach(el => {
+
+    let offsetX, offsetY, isDragging = false;
+
+    el.addEventListener("mousedown", e => {
+        isDragging = true;
+        offsetX = e.clientX - el.offsetLeft;
+        offsetY = e.clientY - el.offsetTop;
+        el.style.zIndex = 1000;
+    });
+
+    document.addEventListener("mousemove", e => {
+        if(!isDragging) return;
+        el.style.left = (e.clientX - offsetX) + "px";
+        el.style.top = (e.clientY - offsetY) + "px";
+    });
+
+    document.addEventListener("mouseup", () => {
+        isDragging = false;
+        el.style.zIndex = "";
+    });
+
+});
+
+</script>
+<div class="drag-text">Drag around! </div>
+ <a href="index.html" style="color: black;">Go back</a>
+</body>
+</html>
+           
+ 

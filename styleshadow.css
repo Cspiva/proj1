@@ -1,0 +1,64 @@
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f7a6c9; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Arial", sans-serif;
+}
+
+.poster {
+  background-color: white;
+  width: 900px;
+  height: 700px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.poster h1 {
+  color: #e75480;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  color: #b84a6f;
+  font-style: italic;
+}
+
+.poster img {
+  width: 80%;
+  border-radius: 15px;
+  margin: 20px 0;
+}
+
+.poster p {
+  color: #444;
+  line-height: 1.5;
+}
+#sword{
+    width:400px;
+
+    transform-origin: bottom center; /* swing from bottom */
+    animation: swing 2s ease-in-out infinite;
+}
+
+@keyframes swing{
+    0%   { transform: rotate(-20deg); }
+    50%  { transform: rotate(20deg); }
+    100% { transform: rotate(-20deg); }
+}
+.cool {
+  margin-top: 20px;
+  background-color: #ffe3ef;
+  padding: 15px;
+  border-radius: 12px;
+  color: #b84a6f;
+  font-weight: bold;
+}
+#ldshadowlady {
+	width: 320px;
+}

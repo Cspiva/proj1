@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+    font-family: arial, sans-serif;
+}
+
+.page {
+    display: flex;
+    height: 100vh;
+    weight: 100vw;
+}
+.album {
+  width: 50vw;
+  height: 100vh;
+  background-color: #111;
+  display: flex;
+  justify-content: center;
+ background-color: #06141E;
+}
+.pic {
+  width: auto;
+  max-width: auto;
+}
+.lyrics {
+
+    display: flex;
+  width: 50vw;
+  height: 100vh;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #06141E;
+}
+.lyrics h2 {
+
+  margin-top: 0;
+}

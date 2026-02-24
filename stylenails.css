@@ -1,0 +1,26 @@
+body {
+    background-color: #353535;
+    margin: 0;
+    height: 100vh;
+    width: 100vw;
+    background-image: url("assets/nails.jpg");
+   background-position: center;
+ background-size: cover;
+ background-repeat: no-repeat;
+animation: bgtoggle 15s infinite;
+}
+@keyframes bgtoggle {
+    0% { background-image: url("assets/nails.jpg");}
+     15%% { background-image: url("assets/nails2.jpg");}
+      30% { background-image: url("assets/nails3.jpg");}
+       45% { background-image: url("assets/nails4.jpg");}
+          60% { background-image: url("assets/nails5.jpg");}
+             85% { background-image: url("assets/nails6.jpg");}
+                100% { background-image: url("assets/nails7.jpg");}
+}
+
+#link {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>DVD Bounce</title>
+   <link rel="stylesheet" href="style7.css"/>
+<style>
+
+
+html, body{
+    height:100%;
+    margin:0;
+    overflow:hidden;
+}
+
+body{
+    animation: bgCycle 12s ease-in-out infinite;
+}
+
+
+@keyframes bgCycle{
+    0%   { background:#2b0a3d; } 
+    25%  { background:#0b1a3a; } 
+    50%  { background:#0f2b1a; } 
+    75%  { background:#000000; } 
+    100% { background:#2b0a3d; }
+}
+
+
+#dvd{
+    position:absolute;
+    width:200px;
+    height:100px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:40px;
+    font-weight:bold;
+    color:white;
+
+    border-radius:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<img src="assets/dvd.png" id="dvd">
+
+<script>
+const dvd = document.getElementById("dvd");
+
+let x = 100;
+let y = 100;
+let dx = 3;
+let dy = 3;
+
+const acceleration = 1.0005;
+const maxSpeed = 8;
+
+function animate(){
+
+    const screenW = window.innerWidth;
+    const screenH = window.innerHeight;
+    const logoW = dvd.offsetWidth;
+    const logoH = dvd.offsetHeight;
+
+    x += dx;
+    y += dy;
+
+    if(x + logoW >= screenW || x <= 0) dx *= -1;
+    if(y + logoH >= screenH || y <= 0) dy *= -1;
+
+    dx *= acceleration;
+    dy *= acceleration;
+
+    dx = Math.max(Math.min(dx, maxSpeed), -maxSpeed);
+    dy = Math.max(Math.min(dy, maxSpeed), -maxSpeed);
+
+    dvd.style.left = x + "px";
+    dvd.style.top = y + "px";
+
+    requestAnimationFrame(animate);
+}
+
+animate();
+</script>
+ <a href="index.html" id="link" style="color: white;">Go Back</a>
+</body>
+</html>

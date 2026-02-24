@@ -1,0 +1,13 @@
+body {
+    background-color: black;
+    background-image: url(assets/mineme.jpg);
+   background-position: center;
+    background-repeat: no-repeat;
+
+background-attachment: fixed;
+}
+#shadow {
+    position: absolute;
+    top: 738px;
+    right: 524px;
+      }

@@ -1,0 +1,94 @@
+body {
+    background-color: #FFF7ED;
+}
+.cadenspiva {
+     width: 580px;
+    position: absolute;
+    top: 20px;
+    left: 50px;
+      transition: transform 0.3s ease;
+    -webkit-box-shadow: 5px 4px 22px 6px rgba(0,0,0,0.5); 
+box-shadow: 5px 4px 22px 6px rgba(0,0,0,0.5);
+}
+
+.cadenspiva:hover {
+       transform: scale(1.1); 
+}
+
+.mainphoto {
+    width: 580px;
+    position: absolute;
+    top: 150px;
+    right: 50px;
+     transition: transform 0.3s ease;
+    -webkit-box-shadow: 5px 4px 22px 6px rgba(0,0,0,0.5); 
+box-shadow: 5px 4px 22px 6px rgba(0,0,0,0.5);
+}
+
+.mainphoto:hover {
+   transform: scale(1.1); 
+}
+
+#red_folder {
+    
+    position: absolute;
+
+      transition: transform 0.3s ease;
+    top: 700px;
+      }
+      #red_folder:hover {
+       transform: scale(1.1); 
+}
+
+#blue_folder {
+    position: absolute;
+    top: 500px;
+    left: 380px;
+ transition: transform 0.3s ease;
+      }
+      #blue_folder:hover {
+         transform: scale(1.1); 
+      }
+#green {
+    position: absolute;
+    top: 700px;
+    left: 800px;
+     transition: transform 0.3s ease;
+} 
+#green:hover {
+         transform: scale(1.1); 
+      }
+#orange_folder {
+    position: absolute;
+    top: 140px;
+    left: 790px;
+     transition: transform 0.3s ease;
+      }
+      #orange_folder:hover {
+         transform: scale(1.1); }
+    #purple {
+    position: absolute;
+    top: 760px;
+    left: 320px;
+     transition: transform 0.3s ease;
+      }
+      #purple:hover {
+         transform: scale(1.1); }
+     #yellow {
+    position: absolute;
+    top: 320px;
+    left: 50px;
+     transition: transform 0.3s ease;
+      }
+      #yellow:hover {
+         transform: scale(1.1); }
+              #pink {
+    position: absolute;
+    top: 400px;
+    left: 700px;
+     transition: transform 0.3s ease;
+      }
+      #pink:hover {
+         transform: scale(1.1); }
+    
+    

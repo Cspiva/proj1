@@ -1,0 +1,119 @@
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #004D26;
+    font-family: "Georgia", serif;
+}
+
+
+.postcard {
+    width: 780px;
+    height: 470px;
+    position: relative;
+    display: flex;
+    gap: 30px;
+    padding: 35px;
+
+    background: #fffdf4;
+
+ 
+    background-image:
+        repeating-linear-gradient(
+            45deg,
+            rgba(0,0,0,0.02) 0px,
+            rgba(0,0,0,0.02) 2px,
+            transparent 2px,
+            transparent 6px
+        );
+
+    border-radius: 6px;
+
+
+    box-shadow:
+        0 30px 70px rgba(0,0,0,0.25),
+        inset 0 0 60px rgba(0,0,0,0.05);
+
+    transform: rotate(-3deg);
+}
+
+
+.postcard::before {
+    content: "";
+    position: absolute;
+    top: -18px;
+    left: 40%;
+    width: 140px;
+    height: 40px;
+    background: rgba(255, 230, 150, 0.6);
+    border-radius: 6px;
+    transform: rotate(4deg);
+}
+
+
+
+.message {
+    flex: 2;
+}
+
+.message h1 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+    color: #444;
+}
+
+.message p {
+    color: #666;
+}
+
+
+.quote {
+    margin-top: 30px;
+    font-size: 1.5rem;
+    line-height: 1.7;
+    color: #222;
+    font-family: "Handlee", cursive;
+}
+
+
+.divider {
+    width: 2px;
+    background: linear-gradient(transparent, #bbb, transparent);
+}
+
+.address {
+    flex: 1;
+    position: relative;
+}
+
+
+.stamp {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 12px 16px;
+    font-size: 1.8rem;
+    background: #cde7ff;
+    border-radius: 6px;
+
+    /* stamp edge */
+    outline: 3px dashed white;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+
+.to {
+    margin-top: 90px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.line {
+    border-bottom: 1px solid #999;
+    margin: 18px 0;
+}
+

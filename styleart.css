@@ -1,0 +1,20 @@
+.drag-text{
+    font-family: "Comic Sans MS", cursive;
+    position:fixed;
+    bottom:45px;
+    left:25px;
+    font-size:60px;
+    font-weight:700;
+    color:black;
+    pointer-events:none; 
+}
+a{
+    font-family: "Comic Sans MS", cursive;
+    position:fixed;
+    bottom:25px;
+    left:30px;
+    font-size:20px;
+    font-weight:700;
+    color:black;
+
+}
